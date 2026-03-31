@@ -1,0 +1,724 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Лесная промышленность (5)</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+	border-collapse: collapse;
+}
+
+table {
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="1c73e57c-5871-81ff-a362-daa1637d7eb4" class="page sans"><header><img class="page-cover-image" src="afea69373be30489b28698fc0431f80f.jpg" style="object-position:center 50.44%"/><div class="page-header-icon page-header-icon-with-cover"><img class="icon" src="pipes.svg"/></div><h1 class="page-title" dir="auto">Лесная промышленность (5)</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8144-b49e-ed1b3855a1c4" class="">В структуру лесной промышленности входят:</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8127-a4da-ff070dd87c11" class="bulleted-list"><li style="list-style-type:disc">Заготовка древесины</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8195-8f47-c1a7d6380425" class="bulleted-list"><li style="list-style-type:disc">Деревообрабатывающая промышленность</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-816c-a928-f46f390ed815" class="bulleted-list"><li style="list-style-type:disc">Лесохимическая промышленность</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-818d-afef-d6d6dd966072" class="bulleted-list"><li style="list-style-type:disc">Целлюлозно-бумажная промышленность</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8123-ba7c-e7bf4d1f1adb" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81e0-a376-d6997ee33d6f" class=""><strong><span style="border-bottom:0.05em solid">Лесозаготовка</span></strong></h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c2-986c-f72fa42d72b4" class=""><strong><span style="border-bottom:0.05em solid">Лесные ресурсы в мире сконцентрированы преимущественно в двух “поясах”:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-814e-9908-c4f03ca1337c" class="bulleted-list"><li style="list-style-type:disc"><strong>Северный лесной пояс</strong> - природные зоны тайги, смешанных и широколиственных лесов</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81aa-89f7-da1d684fb5be" class="bulleted-list"><li style="list-style-type:disc"><strong>Южный лесной пояс </strong>- природная зона экваториальных и субэкватриальных лесов</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81a0-ba43-db510493bf47" class="image" style="text-align:left"><a href="image.png"><img style="width:720px" src="image.png"/></a><figcaption>Карта распространения лесов в мире</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816a-a603-d637b7e1a995" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8105-8f14-c56e2fbdc251" class=""><strong><span style="border-bottom:0.05em solid">Сравнительная характеристика двух лесных поясов:</span></strong></p></div><div style="display:contents" dir="ltr"><table id="1c73e57c-5871-81b6-8b09-f3190489f020" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-8147-b5f1-e7265736efbb"><th id="fV:?" class="simple-table-header-color simple-table-header" style="width:336px">Южный</th><th id="bGdJ" class="simple-table-header-color simple-table-header" style="width:395px">Северный</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-81b9-a051-d5e669cacbeb"><td id="fV:?" class="" style="width:336px">Сокращение площади лесов (подсечно-огневое земледелие, вырубка)</td><td id="bGdJ" class="" style="width:395px">Увеличение площади лесов (!). Во-первых, из-за постоянных лесопосадок в развитых странах. Во-вторых, из-за глобального изменения климата (северная граница тайги продвигается на север)</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-8183-8868-e4232d6bb698"><td id="fV:?" class="" style="width:336px">Быстрый прирост древесины (из-за высокой продуктивности биомассы)</td><td id="bGdJ" class="" style="width:395px">Медленный прирост древесины</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-81da-95f2-f5dcd6871f91"><td id="fV:?" class="" style="width:336px">Преимущественно лиственные породы деревьев, в т.ч. ценные (Например, эбен, сандал, амарант и др.)</td><td id="bGdJ" class="" style="width:395px">Преимущественно хвойные породы древесины</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8156-9506-f5c52103bc33" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b9-9682-e02417512f86" class=""><strong>Россия - мировой лидер по запасам лесных ресурсов</strong> (иначе говоря, древесины). В ней находится свыше 20% мировых запасов древесины, а также более половины мировых запасов древесины хвойных пород.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e5-afaa-e87c855eaaca" class="">Мировой топ стран по запасам лесных ресурсов, кстати, выглядит следующим образом:</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-811a-9ac3-e8c0ce61d594" class="image" style="text-align:left"><a href="image%201.png"><img style="width:480px" src="image%201.png"/></a><figcaption>Данные по площади некоторых стран, правда, вызывают сомнения</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d1-b152-f4463d45536e" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f5-a004-eb32099290d6" class=""><strong><span style="border-bottom:0.05em solid">Самые распространенные породы деревьев в России:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8170-98ea-f8758c9700e4" class="bulleted-list"><li style="list-style-type:disc">Лиственница (~35% всех запасов древесины)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-814d-b76d-d2ba360f8467" class="bulleted-list"><li style="list-style-type:disc">Сосна(~15%)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8115-ac5a-d408e516e8ba" class="bulleted-list"><li style="list-style-type:disc">Береза</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8112-b06a-ed10194e51d2" class="bulleted-list"><li style="list-style-type:disc">Ель</li></ul></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81c2-ad4a-db5dc1689816" class="image" style="text-align:left"><a href="image%202.png"><img style="width:816px" src="image%202.png"/></a><figcaption>Карта преобладающих пород в лесах России</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818d-baad-d9c54b379b45" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8149-8444-e1646e184c6b" class="">Далеко не во всех регионах России есть значительные запасы лесных ресурсов.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f0-8acd-c205274402bd" class=""><strong><span style="border-bottom:0.05em solid">По общей площади лесов среди субъектов РФ лидируют:</span></strong></p></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-815b-9a09-dd2e9eb866e7" class="numbered-list" start="1"><li>Республика Якутия (более 150 млн га)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81ee-99ca-c7d5d0832072" class="numbered-list" start="2"><li>Красноярский край (более 100 млн га)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81c7-95be-c7d3952786d1" class="numbered-list" start="3"><li>Иркутская область (более 60 млн га)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81f5-8bda-f488593d3ec9" class="numbered-list" start="4"><li>Хабаровский край (более 50 млн га)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-813a-8627-d374c600e2eb" class="numbered-list" start="5"><li>Республика Коми (более 30 млн га)</li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8139-8528-cd58a7c4b13a" class=""><strong><span style="border-bottom:0.05em solid">Топ-5 регионов по доле площади территории, покрытой лесом:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8130-87c1-c5ed68612169" class="bulleted-list"><li style="list-style-type:disc">Иркутская обл. (82% территории)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8154-a6d2-e6d684df5647" class="bulleted-list"><li style="list-style-type:disc">Приморский край (77%)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81d3-baf6-d0c06af5bfa5" class="bulleted-list"><li style="list-style-type:disc">Костромская обл. (74%)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81fd-8645-cc8dfd8cdd1b" class="bulleted-list"><li style="list-style-type:disc">Коми (72%)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8141-ab81-f0f4475cef66" class="bulleted-list"><li style="list-style-type:disc">Пермский край (72%)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d4-a51f-fb5aaf58cc9b" class=""><strong><span style="border-bottom:0.05em solid">Самые безлесные регионы</span></strong> - Калмыкия (0.2% территории покрыто лесом), Ставропольский край и прочие регионы Юга Европейской части страны, а также НАО и ЧАО.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b8-a14b-f71c756c96a0" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d1-9056-d09bcf0fbcbb" class=""><strong>Но, как мы помним запасы ≠ добыча. </strong>Например, в Якутии объемы добычи леса далеко не самые большие. Это объясняется отсутствием транспортной инфраструктуры во многих районах, трудными климатическими условиями, сравнительно низкой ценностью лиственничной древесины. </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-813c-89ad-d6fee2b96f57" class=""><strong><span style="border-bottom:0.05em solid">По заготовке древесины в России лидируют:</span></strong></p></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8132-993c-c74f127246b3" class="numbered-list" start="1"><li>Иркутская обл. </li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8105-a684-f492f838d8c4" class="numbered-list" start="2"><li>Красноярский край</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8156-92a6-cd03f1e7c2b5" class="numbered-list" start="3"><li>Вологодская обл.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81a9-b357-d551501f71ef" class="numbered-list" start="4"><li>Архангельская обл</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8114-81d9-c7dafbb3ab02" class="numbered-list" start="5"><li>Свердловская обл.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8102-9a2e-d46aa13d8d4a" class="numbered-list" start="6"><li>Кировская обл.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81f0-b1ce-fbce07086aec" class="numbered-list" start="7"><li>Республика Коми</li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81be-b447-d9ddfa219000" class="">Во всех этих регионах основные районы лесозаготовки приурочены к транспортным магистралям (Например, в Иркутской оласти — к Транссибу и БАМу)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8167-8755-ebdcc9c262ac" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8199-b5e1-f7236c529fee" class=""><strong>Россия входит в первую пятерку стран мира по объемам заготовки древесины, вместе с США, Китаем, Бразилией и Канадой. В Европе лидерами по производству леса-кругляка являются Швеция и Финляндия.</strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8166-be57-ee199a3bced6" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8146-8be5-f0e7cb55a542" class="">Лес-кругляк - важный экспортный товар для России. Вывоз его осуществляется преимущественно в Китай, Японию, Европу, страны Ближнего Востока. При этом экспорт необработанной древесины гораздо менее выгоден, чем экспорт продуктов ее переработки, правительство РФ предпринимает различные меры по снижению объемов экспорта кругляка.</p></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-81be-b82b-cb0bc2acabf6"/></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81d5-a60d-f9fa0f66957b" class="">Деревообрабатывающая промышленность</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b5-8f7b-c0840ca8d570" class=""><strong>Деревообрабатывающая промышленность осуществляет механическую обработку древесины. </strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a1-80a1-c8713e9f9686" class="">Основные виды продукции отрасли - пиломатериалы (брус, доски, шпалы и т.п.), спички, древесные плиты для строительства, мебель и проч.</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8182-9f22-c1022eb04995" class="image" style="text-align:left"><a href="0aba8dfd-25a0-4999-aa3c-4c9029622ac0.png"><img style="width:529.6551724137931px" src="0aba8dfd-25a0-4999-aa3c-4c9029622ac0.png"/></a><figcaption>Более трети полотна железных дорог в России - на деревянных шпалах</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8180-b1eb-fac3066a18d4" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c4-840e-fc2885eb999e" class=""><strong><span style="border-bottom:0.05em solid">Основные регионы производства пиломатериалов в РФ</span></strong> и важнейшие центры этой отрасли:</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81eb-9412-e12a08e93adc" class="bulleted-list"><li style="list-style-type:disc"><strong>Иркутская обл.</strong> (Усть-Илим, Братск и проч.)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b9-8da3-f3acb3ff3927" class="bulleted-list"><li style="list-style-type:disc"><strong>Красноярский край</strong> (Лесосибирск, Енисейск и проч.)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8168-aca5-ef8b7001a585" class="bulleted-list"><li style="list-style-type:disc"><strong>Коми </strong>(Сыктывкар и проч.)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8169-b747-f810aa752740" class="bulleted-list"><li style="list-style-type:disc"><strong>Карелия </strong>(Сегежа, Кондопога и проч.)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8117-aef6-eda5d0b7a860" class="bulleted-list"><li style="list-style-type:disc"><strong>Архангельская обл. </strong>(Архангельск, Котлас и проч.)</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-816b-8a6e-ce5316f81fd7"/></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c4-96c0-e6103277740f" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8186-828d-d6fe83112efc" class="">По <strong>производству фанеры </strong>лидирующими регионами являются Костромская область и республика Коми. Более половины фанеры, произведенной в России, отправляется на экспорт.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8189-ae1d-c22c67cc54a2" class="">Важнейшим центром <strong>спичечной промышленности</strong> является г. Балабаново в Калужской области. Спички делают (в основном), из осиновой древесины.</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8106-9ee4-e59aaa2ec178" class="image" style="text-align:left"><a href="e440a1e0-43db-48bb-a357-683d28b7cbb4.png"><img style="width:240px" src="e440a1e0-43db-48bb-a357-683d28b7cbb4.png"/></a></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8169-83e3-e3d0806e1d73"/></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c8-9cf6-dee5d5c42207" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b9-a8a0-cd0a3048fd31" class="">Предприятия, производящие мебель, тяготеют (в основном) к потребителю. Почти половина объемов производства мебели в РФ приходится на ЦФО. В Сибири и на ДВ крупных центров производства мебели не сформироваось, несмотря на близость сырьевой базы.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c3-bfc6-f59ef381042d" class=""><strong><span style="border-bottom:0.05em solid">Основные центры мебельной промышленности:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-817c-b3ee-c5d6bf95fb89" class="bulleted-list"><li style="list-style-type:disc">Москва</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-819a-857f-e7d79dad73d3" class="bulleted-list"><li style="list-style-type:disc">Шатура (Мос.обл.)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81a6-b2b4-de133c3a9495" class="bulleted-list"><li style="list-style-type:disc">Воронеж</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81de-9e28-d900ac9a2eb6" class="bulleted-list"><li style="list-style-type:disc">Саратов</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b0-a00c-d634874fa5e3" class="bulleted-list"><li style="list-style-type:disc">СПб</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810a-990b-c1daf6d57d24" class="bulleted-list"><li style="list-style-type:disc">Глазов (Удмуртия)</li></ul></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-818f-9318-d9d458a62657"/></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-8105-b79b-fb1c22c8292f" class="">Целлюлозно-бумажная промышленность</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-815d-beaa-f479691cb7a8" class=""><strong>Целлюлоза (клетчатка)</strong> - главный составной компонент клеточных оболочек высших растений (в частности, деревьев). Белое, нерастворимое в воде вещество.</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-818f-9050-f02133a3bc33" class="image" style="text-align:left"><a href="image%203.png"><img style="width:336px" src="image%203.png"/></a><figcaption>Целлюлоза</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81fc-af06-d2099887246a" class="">На некоторых предприятиях целлюлоза является конечным продуктом.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-815e-803d-e3961fb8533d" class="">Целлюлоза является основным сырьем для производства бумаги и картона.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f9-a5c4-c777d32e75af" class="">Производство бумаги - важная и развитая отрасль российской лесной промышленности, но по производству бумаги на душу населения Россия существенно отстает от многих развитых стран. К тому же, отмечается недостаточно широкий ассортимент выпускаемой продукции (в частности, в 2022 году в РФ наблюдался дефицит белой писчей бумаги).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8137-87f9-d5de69d10636" class="">Проблемой целлюлозно-бумажной отрасли в России является устаревание оборудования</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8151-ae69-d94b85565124" class=""><strong><span style="border-bottom:0.05em solid">Лидирующие субъекты РФ по производству бумаги:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-813c-8177-da5b942d073e" class="bulleted-list"><li style="list-style-type:disc">Карелия (Сегежа, Кондопога и Питкяранта)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8153-b8eb-dbf44ba4ccbf" class="bulleted-list"><li style="list-style-type:disc">Ленинградская область (Светогорск)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810e-90f0-e544125127e6" class="bulleted-list"><li style="list-style-type:disc">Нижегородская область (Балахна)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81a9-b057-fcbc4814a156" class="bulleted-list"><li style="list-style-type:disc">Пермский край (Соликамск, Краснокамск)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8197-872e-d4c5e04be355" class="bulleted-list"><li style="list-style-type:disc">Архангельская область (Котлас, Коряжма)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8108-92d0-f2b75009d257" class="bulleted-list"><li style="list-style-type:disc">Коми (Сыктывкар)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8178-85bd-c2ce47cdd1fa" class=""><strong><span style="border-bottom:0.05em solid">Центры производства картона:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81da-8720-dda57af973a6" class="bulleted-list"><li style="list-style-type:disc">Архангельск</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8148-ba58-e738c7abfed7" class="bulleted-list"><li style="list-style-type:disc">Братск</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8105-8607-e6c44f478bcf" class="bulleted-list"><li style="list-style-type:disc">Сыктывкар</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81dd-847e-e6ba9c12ab61" class="bulleted-list"><li style="list-style-type:disc">СПб</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8168-a587-f8b484ce46f9" class="bulleted-list"><li style="list-style-type:disc">Набережные Челны</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8124-9b19-e88dc0306659" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8125-a00d-f4356e9ddc05" class="">ЦБК (Целлюлозно-бумажные комбинаты) - “грязные” производства. Они загрязняют атмосферу и водные объекты соединениями серы, азота, тяжелыми металлами, частицами PM2.5. Производство бумаги требует больше воды из расчета на тонну произведенной продукции, чем любая другая отрасль. В частности, Байкальский ЦБК (г. Байкальск) до закрытия в 2013 году был главным источником антропогенного загрязнения акватории Байкала.</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81c2-be72-ee70a0a288d3" class="image" style="text-align:left"><a href="d35e46fe-8e41-4ada-9fae-974d4379a425.png"><img style="width:540.084388185654px" src="d35e46fe-8e41-4ada-9fae-974d4379a425.png"/></a><figcaption>Кондопожский ЦБК</figcaption></figure></div><div style="display:contents" dir="auto"><hr id="1c73e57c-5871-8132-9026-db2b0bacf41b"/></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-8195-89e6-f815fe8687ed" class="">Лесохимия</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816e-a688-def8d2d76737" class="">Подотрасль на стыке лесной и химической промышленности. Продукция - химические вещества, получаемые из древесины и проч. растительных источников сырья.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8145-8cfe-fdf46571d5d2" class="">В некоторых источниках целлюлозно-бумажная промышленность считается подотраслью лесохимии.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81fa-8a01-fa7b0a5e224b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8186-87ff-c7fec17bb7a4" class=""><strong><span style="border-bottom:0.05em solid">Некоторые направления лесохимии:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-813c-afe5-ce7444a98743" class="bulleted-list"><li style="list-style-type:disc">Гидролизное производство (производство фурфурола, сорбита, глюкозы и др. химических соединений)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8148-a508-f55db6413bf1" class="bulleted-list"><li style="list-style-type:disc">Дубильно-экстрактовое производство (дубильные вещества - применяются для т.н. дубления в кожевенном производстве. Это позволяет увеличить пластичность и долговечность кожи).</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8151-995b-f481f20408ba" class="bulleted-list"><li style="list-style-type:disc">Производство канифоли и скипидара (важное сырье для химпрома) из смолы хвойных деревьев.</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8184-960b-ddd572748b5c" class="bulleted-list"><li style="list-style-type:disc">Фармацевтика (например, березовый деготь обладает антисептическим и противопаразитическим действием, скипидар используется при лечении простудных заболеваний и т.д.)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ad-abce-f79e5794f4d3" class="">
+</p></div></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
